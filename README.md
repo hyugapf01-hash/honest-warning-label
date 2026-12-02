@@ -6,6 +6,8 @@
 
 A one-line warning label for the box of a human being (19 of 25 words), delivered by a tiny TypeScript program that writes it to /output/entry.txt: "WARNING: Will check the fridge three times in an hour, each time honestly expecting new food to have appeared."
 
+The label names the most universal human ritual of all: checking a fridge that was empty twenty minutes ago, in sincere hope that snacks have moved in unannounced.
+
 ## Run it
 
 ```sh
